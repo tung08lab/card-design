@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(245, 242, 242);
+    display: flex;
+    justify-content: center;
+
+}
+.card{
+    height: ;
+}
+.card-img-bg{
+    width: 300px;
+    height: 300px
+}
